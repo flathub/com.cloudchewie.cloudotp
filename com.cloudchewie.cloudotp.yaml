@@ -62,8 +62,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/sqlcipher/sqlcipher.git
-        tag: v4.19.0
-        commit: c4b275a47932888216bade83aff2bbc73df0ff85
+        tag: v4.20.0
+        commit: 355d4db92d3404e71faa8088d071a71d767807f4
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
